@@ -1,0 +1,41 @@
+[experiment]
+seeds = [2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035]
+test_size = 0.20
+run_ood = true
+extended_ood = false
+ood_seed = 2026
+min_ood_train = 180
+min_ood_test = 45
+
+[training]
+sequence_length = 8
+epochs = 140
+batch_size = 96
+require_cuda = true
+
+[rg_dta]
+gi_beta = 0.28
+cn_beta = 0.42
+gi_gamma = 0.04
+cn_gamma = 0.08
+gi_temperature = 1.20
+cn_temperature = 0.45
+gi_min_gain = 1.25
+cn_min_gain = 0.02
+gi_min_validation = 300
+cn_min_validation = 500
+
+[routing]
+robust_margin_gi = 0.10
+robust_margin_cn = 0.10
+high_risk_min_validation = 600
+high_risk_gate_delta = -0.20
+strong_gain_delta = -0.50
+low_validation_threshold = 300
+physics_advantage_margin = 0.65
+physics_min_validation = 500
+physics_max_validation_mae = 3.00
+risk_consensus_bad_delta_gi = 0.0
+risk_consensus_bad_delta_cn = 0.30
+risk_consensus_max_shrink = 0.75
+cn_ood_straw_gate_delta = 0.25
