@@ -97,10 +97,6 @@ Mean MAE +/- standard deviation over 10 `StaticConfig_ID` grouped seeds:
 | Target-specific consensus | 17.140 +/- 3.838 | 2.187 +/- 0.350 |
 | **THR-MPD** | **17.062 +/- 3.689** | **2.088 +/- 0.405** |
 
-<p align="center">
-  <img src="assets/grouped_results.png" width="92%" alt="Grouped results">
-</p>
-
 ## Outputs
 
 | File | Content |
@@ -138,4 +134,5 @@ The dataset contains 3,947 observations. Every main split uses
 ## License
 
 Released under the [MIT License](LICENSE).
+
 
