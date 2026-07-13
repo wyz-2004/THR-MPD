@@ -15,10 +15,6 @@ missingness and domain shifts. It uses target-specific branch pools,
 **RG-DTA** dynamic attention, validation-risk gating, and safety fallback.
 All routing decisions are fixed using inner validation before test evaluation.
 
-<p align="center">
-  <img src="assets/thr_mpd_framework.jpg" width="100%" alt="THR-MPD framework">
-</p>
-
 ## Installation
 
 Python 3.12 and an NVIDIA GPU are recommended.
